@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp files Rainmeter may create
+*.tmp
+albumart_tmp.jpg
+
+# OS
+Thumbs.db
+.DS_Store
